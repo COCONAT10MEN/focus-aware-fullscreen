@@ -3,9 +3,10 @@
   "name": "Focus-aware Fullscreen",
   "description": "Hides the bar only when the focused window is fullscreen, not whenever a fullscreen window sits behind the one you are using. Re-applies itself after Caelestia updates.",
   "icon": "icon.svg",
-  "version": "2.5.0",
+  "version": "2.5.1",
   "repository": "https://github.com/COCONAT10MEN/focus-aware-fullscreen",
-  "caelestiaTested": "2.8.0",
+  "caelestiaTested": "3.0.0",
+  "caelestiaMinimum": "3.0.0",
   "type": "quickshell",
   "ui": "main.qml",
   "author": {
