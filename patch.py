@@ -13,7 +13,7 @@ Usage:
     patch.py status <shell dir>   -> prints APPLIED | OUTDATED | MISSING | NOT_NEEDED
 
 Caelestia 2.7.6 and newer hide the bar by the topmost window on each screen
-(the compositor's fullscreenOutputs), which already does what this plugin is
+(the compositor's fullscreenOutputs, behind DesktopPort.monitors since 3.0.1), which already does what this plugin is
 for. There the patcher removes any old block and reports NOT_NEEDED.
 """
 
@@ -111,7 +111,7 @@ def strip(text: str) -> str:
 
 def built_in(text: str) -> bool:
     """Caelestia already hides the bar only for the window on top (2.7.6+)."""
-    return "KWinActiveWindowBridge.fullscreenOutputs" in text
+    return "KWinActiveWindowBridge.fullscreenOutputs" in text or "DesktopPort.monitors.hasFullscreenOn(" in text
 
 
 def patched(text: str):
